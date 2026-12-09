@@ -1,118 +1,129 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:22D3EE&height=200&section=header&text=Hola,%20soy%20José%20Horacio&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20jhoracio.dev&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:22D3EE&height=200&section=header&text=Hola,%20soy%20José%20Horacio&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Frontend%20%C2%B7%20Full-Stack%20%C2%B7%20IA&descAlignY=55&descSize=18" width="100%" alt="José Horacio — Software Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Full-Stack+Software+Developer;jhoracio.dev;Frontend+Dev+%40+Socialler;IT+Engineering+Student+%40+BUAP" alt="Typing SVG" />
+**Desarrollo aplicaciones web, APIs y soluciones con inteligencia artificial.**
+
+[Página web](https://jhoracio.dev) · [LinkedIn](https://www.linkedin.com/in/jhoracio19/) · [Correo](mailto:jhoracio19@hotmail.com)
 
 </div>
 
-<br>
+## 👋 Sobre mí
 
-<table align="center">
-<tr>
-<td width="60%" valign="top">
+Soy **José Horacio Ahuactzin García**, desarrollador de software de **Puebla, México**, y estudiante de **Ingeniería en Tecnologías de la Información en la BUAP**, con egreso previsto para **agosto de 2027**.
 
-### 👋 Sobre mí
+Tengo más de un año de experiencia profesional en desarrollo frontend. He trabajado en plataformas web en producción, implementando funcionalidades, resolviendo errores y optimizando el rendimiento. En mis proyectos también desarrollo APIs, integro servicios en la nube y construyo soluciones con agentes de IA.
 
-Soy desarrollador Full-Stack de **Puebla, México**, y estudiante de Ingeniería en Tecnologías de la Información en la **BUAP**. Construyo sitios web y sistemas a medida a través de **[jhoracio.dev](https://jhoracio.dev)**, y trabajo como **Frontend Developer** en **Socialler**.
+- 💻 Mi experiencia principal está en **TypeScript, React y Next.js**, con proyectos de backend en **Python y FastAPI**.
+- ☁️ He desplegado aplicaciones en **Google Cloud Run** e integrado **Firestore, PostgreSQL y AWS S3** en distintos proyectos.
+- 🤖 Trabajo con **Gemini API y Google GenAI SDK/ADK**, además de herramientas de desarrollo asistido por IA.
+- 🏆 **2.º lugar en el reto Capital One de HackMTY 2026** y **3.er lugar entre 25 equipos en Industry Hack Tec 2026**.
+- 🌐 Desarrollo sitios web y sistemas a medida a través de **[jhoracio.dev](https://jhoracio.dev)**.
+- 🗣️ **Español nativo · Inglés B2 · Alemán A1**.
 
-- 🏢 Desarrollo web y sistemas custom vía **[jhoracio.dev](https://jhoracio.dev)**
-- 💼 Frontend Developer en **Socialler**
-- 🎓 Ingeniería en TI — BUAP, 8vo semestre
-- 🔭 Construyendo **aplicaciones web escalables** y **productos SaaS**
-- 🌱 Trabajando actualmente con **Next.js, Angular, Django** y **Python**
-- ⚡ Me apasiona escribir código limpio y convertir ideas en productos digitales simples y útiles
+## 💼 Experiencia
 
-</td>
-<td width="40%" valign="center">
-<img src="./stats.svg" alt="GitHub Stats" width="100%"/>
-</td>
-</tr>
-</table>
+### Socialler · Frontend Developer
+**Remoto | abril de 2026 – octubre de 2026**
 
-<br>
+- Desarrollé desde cero una plataforma web en producción con **Next.js 14, TypeScript, Server Actions, Zustand y React Query**.
+- Reduje aproximadamente **600 KB del bundle** mediante carga diferida de Three.js y optimización de dependencias.
+- Implementé flujos de autenticación y registro con **React Hook Form y Zod**.
+- Incorporé controles de seguridad como **CSP, HSTS, mitigación de XSS** y protección contra path traversal en integraciones con AWS S3.
+
+### Basil Soluciones · Frontend Web Developer
+**Enero de 2025 – febrero de 2026**
+
+- Contribuí al desarrollo y mantenimiento de plataformas web corporativas, implementando funcionalidades y mejoras de interfaz.
+- Corregí errores en producción y optimicé la navegación de las aplicaciones.
 
 ## 🛠️ Stack tecnológico
 
-<div align="center">
-
-**Lenguajes**
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
-<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-
-**Frameworks & Librerías**
-
-<img src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
-<img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white">
-<img src="https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white">
-<img src="https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white">
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white">
-<img src="https://img.shields.io/badge/Zustand-%23000000.svg?style=for-the-badge&logo=react&logoColor=white">
-
-**Herramientas, DBs & Cloud**
-
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white">
-<img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white">
-
-</div>
-
-<br>
+| Área | Tecnologías |
+| --- | --- |
+| Lenguajes | JavaScript, TypeScript, Python, SQL, PHP, HTML y CSS |
+| Frontend | React, Next.js, Angular, Tailwind CSS, Bootstrap |
+| Estado y formularios | Zustand, React Query, React Hook Form, Zod |
+| Backend y APIs | FastAPI, Django, APIs REST, Pydantic |
+| Bases de datos | PostgreSQL, MySQL, Firestore, Supabase |
+| Nube y herramientas | Google Cloud Platform, Cloud Run, AWS S3, Vercel, Git, GitHub, Docker, Linux/Unix |
+| IA y observabilidad | Gemini API, Google GenAI SDK/ADK, agentes de IA, Cloud Logging, OpenTelemetry |
 
 ## 🚀 Proyectos destacados
 
-<div align="center">
-<table>
-<tr>
-<td width="50%">
+### 🤖 ClientOps · Gestión de clientes con IA
+**AllThingsAgentic Hackathon | septiembre de 2026**
 
-### 🏢 jhoracio.dev
-Desarrollo web y sistemas a medida para pequeños negocios en México. Sitio construido con Angular 20 + SSR.
+Plataforma que integra procesos de CRM y gestión de proyectos mediante agentes autónomos de IA.
 
-📎 [jhoracio.dev](https://jhoracio.dev)
+- Arquitectura con memoria persistente de proyectos, registro de agentes y análisis de requerimientos asistido por IA.
+- Backend asíncrono desplegado en Cloud Run, con validación de datos y observabilidad.
 
-</td>
-</tr>
-</table>
-</div>
+**Tecnologías:** Python, FastAPI, Gemini, Google GenAI SDK/ADK, Firestore, Cloud Run, Pydantic V2 y OpenTelemetry.
 
-<br>
+### 📈 Stackly · Simulador de resiliencia financiera para pymes
+**HackMTY | septiembre de 2026 | 🥈 2.º lugar, reto Capital One**
+
+Colaboré en la definición de la solución y desarrollé el frontend en **36 horas**. El proyecto simula el efecto de decisiones de contratación, inventario, nuevos proyectos y crédito sobre el flujo de efectivo.
+
+**Tecnologías del proyecto:** Python/NumPy, Go y PostgreSQL/TimescaleDB.
+
+### ♻️ Industry Hack Tec · Empaques reutilizables
+**ITESM / ASQ / IISE | agosto de 2026 | 🥉 3.er lugar entre 25 equipos**
+
+- Desarrollé una **PWA con funcionamiento sin conexión en menos de 30 horas**, con **26 pantallas para 4 roles de usuario**.
+- La solución cubre seguimiento de activos, logística, operaciones de comercios y recompensas.
+- Desarrollé un modelo cuantitativo que proyectó **€6.3 millones de ahorro anual y 56% menos emisiones de CO₂ por viaje**, bajo un escenario de conversión del 40%.
+
+**Tecnologías:** Next.js, Expo y TypeScript.
+
+### ☕ Cafeztin · Marketplace con IA
+**Por Amor a Puebla Hackathon | mayo de 2026**
+
+Desarrollé un asistente de WhatsApp y un prototipo de marketplace con IA para un caso de uso dirigido a familias cafetaleras de la Sierra Norte de Puebla. Entregué un prototipo funcional en **36 horas**, integrando IA conversacional y comprensión de imágenes.
+
+**Tecnología principal:** Gemini 2.5 Vision.
+
+### 🌐 jhoracio.dev · Desarrollo web y sistemas a medida
+
+Mi sitio y espacio para ofrecer desarrollo de sitios web y sistemas personalizados para pequeños negocios en México, construido con **Angular y SSR**.
+
+[Visitar jhoracio.dev →](https://jhoracio.dev)
 
 ## 📊 Estadísticas de GitHub
 
 <div align="center">
-<img src="./top-langs.svg" alt="Top Languages" height="165"/>
-<img src="./streak.svg" alt="GitHub Streak" height="165"/>
-</div>
 
-<div align="center">
-<img src="./activity-graph.svg" alt="Activity Graph" width="95%"/>
-</div>
+<img src="./stats.svg" alt="Estadísticas de GitHub" height="165" />
+<img src="./top-langs.svg" alt="Lenguajes más utilizados en GitHub" height="165" />
 
-<br>
+<br />
+
+<img src="./streak.svg" alt="Racha de contribuciones en GitHub" height="165" />
+
+<br />
+
+<img src="./activity-graph.svg" alt="Gráfica de actividad en GitHub" width="95%" />
+
+</div>
 
 ## 🌐 Conecta conmigo
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/jhoracio19/">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-<a href="https://www.instagram.com/jhoracioag19/">
-  <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" />
 </a>
 <a href="https://jhoracio.dev">
-  <img src="https://img.shields.io/badge/Website-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white">
+  <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge" alt="Portfolio" />
+</a>
+<a href="mailto:jhoracio19@hotmail.com">
+  <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge" alt="Correo electrónico" />
+</a>
+<a href="https://www.instagram.com/jhoracioag19/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge" alt="Instagram" />
 </a>
 
 </div>
 
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:6366F1&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:6366F1&height=100&section=footer" width="100%" alt="" />
